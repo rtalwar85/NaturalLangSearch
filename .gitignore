@@ -1,0 +1,20 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Logs
+*.log
+
+# Java / Maven
+backend/target/
+
+# React / Vite
+frontend/node_modules/
+frontend/dist/
+
+# Local env files (keep examples committed)
+backend/.env
+frontend/.env
+

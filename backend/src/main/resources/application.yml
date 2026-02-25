@@ -1,0 +1,17 @@
+server:
+  port: ${SERVER_PORT:8080}
+
+spring:
+  application:
+    name: NaturalLangSearch
+
+commerce:
+  api:
+    base-url: ${COMMERCE_API_BASE_URL:http://jgtstaurwcs.development.justgroup.internal:3737}
+    store-id: ${COMMERCE_STORE_ID:90101}
+    lang-id: ${COMMERCE_LANG_ID:-1}
+    category-profile-name: ${COMMERCE_CATEGORY_PROFILE_NAME:X_IBM_findSubCategories}
+    category-depth-and-limit: ${COMMERCE_CATEGORY_DEPTH_AND_LIMIT:*}
+    default-page-size: ${COMMERCE_DEFAULT_PAGE_SIZE:24}
+    connect-timeout-ms: ${COMMERCE_CONNECT_TIMEOUT_MS:5000}
+    read-timeout-ms: ${COMMERCE_READ_TIMEOUT_MS:20000}
